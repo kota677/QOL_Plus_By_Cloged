@@ -1,1 +1,30 @@
-
+{
+  "format_version": 2,
+  "header": {
+    "name": "QOL+ By Cloged",
+    "description": "Advanced Minecraft Bedrock Command Management System",
+    "uuid": "1c0fed7c-a41d-43e6-9567-69e575176fea",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 60]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "81f41d86-edb9-44eb-bc06-fec4a153f42e",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "df502a76-41f0-4e9a-a36e-5773d661aac3",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    }
+  ]
+}
